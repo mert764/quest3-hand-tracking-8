@@ -1,0 +1,19 @@
+NAVE — OPENING THE EXPERIENCE ON MAC
+
+Why a direct click shows a blank scene
+Browsers block local CSV and JavaScript module loading when index.html is opened directly. Start a small web server that listens only on this Mac, then open the local address below. Your CSV stays on this computer.
+
+1. Unzip the download.
+2. Open Terminal (Applications → Utilities → Terminal).
+3. Type: cd  (include a space after cd), then drag the unzipped project folder from Finder into the Terminal window and press Return.
+4. Start the local-only server by typing:
+
+   python3 -m http.server 8000 --bind 127.0.0.1
+
+5. In Safari or Chrome, open:
+
+   http://127.0.0.1:8000
+
+Leave the Terminal window open while using the experience. To stop the server, return to Terminal and press Control-C.
+
+For Meta Quest 3, the experience needs to be hosted on an HTTPS website for WebXR. The local preview is for desktop testing.
